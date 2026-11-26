@@ -1,9 +1,9 @@
 cask "akaiutil-gui" do
   arch arm: "arm", intel: "intel"
 
-  version "0.3.0"
-  sha256 arm:   "a0179d2fc70c12cc60abdfc8b2ae2e28f59839cb98f38815ca9344f06e50ffc3",
-         intel: "0e81b9855d6f4f8a1dd51fc27cb437ecbfacbc4aa1935b78b0659d60b2448adc"
+  version "0.4.0"
+  sha256 arm:   "d9b9f622cdb378119e0d19bd4866c7559b5041f89103f235bdfd935f0a3f9256",
+         intel: "dc8d0e9a889bce92d4fbef979149e9fc871c3beb56feb1e65abbfc5fe10d8d84"
 
   url "https://github.com/martincurkovic/akaiutil-gui/releases/download/v#{version}/akaiutil-GUI-macos-#{arch}.dmg"
   name "akaiutil-GUI"
