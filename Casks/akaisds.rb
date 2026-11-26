@@ -1,9 +1,9 @@
 cask "akaisds" do
   arch arm: "arm", intel: "intel"
 
-  version "1.4.2"
-  sha256 arm:   "41a375c174b97c7fb493e2ad14ea04243d2a8b0f6be9bce0ab06b3500396dcec",
-         intel: "e96572ba9b9f16033c4f49e791a33504a0e2d9c79264ceaec3f6dea19e3e65f7"
+  version "1.4.3"
+  sha256 arm:   "41a68649125e680879768164dcb27996fba202e15c2947100de3b123beeebf9d",
+         intel: "61bed86dbbd4cf57364c926e21d9dacea4e0cc935d2b98f001ff4dfa7445ac90"
 
   url "https://github.com/martincurkovic/AKAISDS/releases/download/v#{version}/AKAISDS-macos-#{arch}.dmg"
   name "AKAISDS"
